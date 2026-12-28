@@ -1,0 +1,1 @@
+{"model":"deepseek-v4.1-flash-1214-uncensored","messages":[{"role":"user","content":"Explain in about 300 words how photosynthesis works, then write a short Python function that returns the n-th Fibonacci number."}],"max_tokens":2000}
